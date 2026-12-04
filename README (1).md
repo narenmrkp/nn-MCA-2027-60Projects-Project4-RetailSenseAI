@@ -138,4 +138,4 @@ Synthetic unconstrained demand does not model censored sales; future schedules a
 ## Author
 **Narendra Nandyala — Former Jr Works Manager (Group-B Gazetted, Ministry of Defence, Govt of India)**
 
-Portfolio: https://nn-profile2026.netlify.app/ · GitHub: https://github.com/narenmrkp
+Portfolio: https://naren-profile2027.netlify.app/ · GitHub: https://github.com/narenmrkp
